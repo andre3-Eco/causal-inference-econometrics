@@ -1,0 +1,16 @@
+﻿__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+*.env
+client_secrets.json
+.RData
+.Rhistory
+.Rproj.user/
+Rplots.pdf
+.DS_Store
+Thumbs.db
+*.pdf
+
